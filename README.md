@@ -143,21 +143,6 @@ Run with:
 pytest -q
 ```
 
-Consider adding CI later (GitHub Actions) to run tests on each push.
-
----
-
-## 🛣️ Roadmap
-
-* [ ] Package the project and publish to PyPI
-* [ ] Add `requirements.txt` / `pyproject.toml`
-* [ ] Export to Prometheus/OpenTelemetry
-* [ ] Add dark/light theme to GUI
-* [ ] Add alerts (desktop notification / email / webhook)
-* [ ] Cross-platform packaging (PyInstaller)
-
----
-
 ## 🤝 Contributing
 
 PRs and issues welcome! Please:
